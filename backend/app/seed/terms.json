@@ -1,0 +1,1042 @@
+[
+  {
+    "term": "MVP",
+    "slug": "mvp",
+    "definition": "Minimum Viable Product - the simplest version of a product that can be released to gather customer feedback",
+    "example": "Airbnb's MVP was just a simple website where Brian and Joe rented out their spare room to validate the core idea",
+    "category": "Product",
+    "difficulty": 1,
+    "when_to_use": "When discussing early-stage product development and validating business hypotheses",
+    "fun_fact": "Instagram started as Burbn, a location check-in app, before the founders decided to focus only on photo sharing - their MVP pivot"
+  },
+  {
+    "term": "Series A",
+    "slug": "series-a",
+    "definition": "The first major round of venture capital funding after seed stage, typically ranging from $2-15 million",
+    "example": "Uber raised $11 million in Series A funding in 2011 from Benchmark Capital",
+    "category": "Funding",
+    "difficulty": 2,
+    "when_to_use": "When talking about startup funding stages and investor rounds",
+    "fun_fact": "Series A investors are often called 'growth stage' investors because the company should be showing clear product-market fit"
+  },
+  {
+    "term": "Pivot",
+    "slug": "pivot",
+    "definition": "A fundamental shift in business strategy, often changing the product or target market while keeping the team",
+    "example": "Twitter pivoted from Odeo, a podcasting platform that failed when Apple added podcasts to iTunes",
+    "category": "Strategy",
+    "difficulty": 1,
+    "when_to_use": "When a startup changes its core product, market, or business model",
+    "fun_fact": "The term became popular after YouTube co-founder Karim Bishara discussed how many successful startups pivot at least once"
+  },
+  {
+    "term": "Unicorn",
+    "slug": "unicorn",
+    "definition": "A privately-held startup company valued at over $1 billion",
+    "example": "Dropbox became a unicorn in 2011 when it was valued at $1 billion before going public",
+    "category": "Valuation",
+    "difficulty": 1,
+    "when_to_use": "When referring to extremely valuable private companies or rare startup successes",
+    "fun_fact": "The term was coined in 2013 by venture capitalist Aileen Lee; there are now thousands of unicorns globally"
+  },
+  {
+    "term": "Burn Rate",
+    "slug": "burn-rate",
+    "definition": "The rate at which a company spends its cash reserves, typically measured monthly",
+    "example": "A startup with $1 million in funding and a $100,000 monthly burn rate has 10 months of runway",
+    "category": "Finance",
+    "difficulty": 2,
+    "when_to_use": "When discussing a startup's financial sustainability and runway",
+    "fun_fact": "During the dot-com bubble, some companies had such high burn rates they'd go bankrupt in months despite having millions in funding"
+  },
+  {
+    "term": "Runway",
+    "slug": "runway",
+    "definition": "The amount of time a company can operate before running out of money",
+    "example": "A startup with $500K in the bank and $50K monthly burn rate has 10 months of runway",
+    "category": "Finance",
+    "difficulty": 2,
+    "when_to_use": "When discussing how long a startup can survive before needing new funding",
+    "fun_fact": "Most VCs prefer to see at least 18-24 months of runway before considering additional investment"
+  },
+  {
+    "term": "Product-Market Fit",
+    "slug": "product-market-fit",
+    "definition": "The stage where a product satisfies a strong market demand and customers actively want it",
+    "example": "Slack achieved product-market fit when internal users begged the team to sell their communication tool externally",
+    "category": "Product",
+    "difficulty": 3,
+    "when_to_use": "When evaluating whether a startup has found its core audience and demand",
+    "fun_fact": "Marc Andreessen defined product-market fit as 'when the market pulls the product out of your hands'"
+  },
+  {
+    "term": "DAU/MAU",
+    "slug": "dau-mau",
+    "definition": "Daily Active Users / Monthly Active Users - key metrics tracking how many unique users engage with a product",
+    "example": "TikTok reports 1 billion monthly active users (MAU), making it one of the most successful apps ever",
+    "category": "Metrics",
+    "difficulty": 1,
+    "when_to_use": "When discussing user engagement and growth metrics for apps and platforms",
+    "fun_fact": "The DAU/MAU ratio reveals engagement: if DAU is 30% of MAU, users are opening the app 3 times per month on average"
+  },
+  {
+    "term": "CAC",
+    "slug": "cac",
+    "definition": "Customer Acquisition Cost - the total cost to acquire one new customer, including marketing and sales",
+    "example": "If a SaaS company spends $10,000 on marketing and gains 100 customers, their CAC is $100",
+    "category": "Metrics",
+    "difficulty": 2,
+    "when_to_use": "When analyzing the efficiency of sales and marketing spending",
+    "fun_fact": "Healthy SaaS companies typically have a CAC that pays back within 12-18 months of customer lifetime value"
+  },
+  {
+    "term": "LTV",
+    "slug": "ltv",
+    "definition": "Lifetime Value - the total profit a company expects from a customer over their entire relationship",
+    "example": "A SaaS customer paying $100/month for 3 years generates $3,600 in LTV",
+    "category": "Metrics",
+    "difficulty": 2,
+    "when_to_use": "When assessing customer profitability and sustainable growth economics",
+    "fun_fact": "The LTV to CAC ratio should ideally be 3:1 or higher for sustainable business growth"
+  },
+  {
+    "term": "Churn Rate",
+    "slug": "churn-rate",
+    "definition": "The percentage of customers who stop using a product within a given time period",
+    "example": "If a streaming service has 1,000 subscribers and 50 cancel each month, the monthly churn rate is 5%",
+    "category": "Metrics",
+    "difficulty": 2,
+    "when_to_use": "When analyzing customer retention and the health of subscription businesses",
+    "fun_fact": "Even successful companies stress about churn; Netflix obsesses over even 0.1% changes in monthly churn"
+  },
+  {
+    "term": "B2B",
+    "slug": "b2b",
+    "definition": "Business-to-Business - companies that sell products or services to other businesses",
+    "example": "Salesforce, Slack, and HubSpot are B2B companies that sell to enterprises",
+    "category": "Business Model",
+    "difficulty": 1,
+    "when_to_use": "When categorizing business models based on target customers",
+    "fun_fact": "B2B companies typically have longer sales cycles (3-12 months) but higher LTV than B2C"
+  },
+  {
+    "term": "B2C",
+    "slug": "b2c",
+    "definition": "Business-to-Consumer - companies that sell directly to individual end users",
+    "example": "Netflix, Uber, and Instagram are B2C companies that sell directly to consumers",
+    "category": "Business Model",
+    "difficulty": 1,
+    "when_to_use": "When categorizing business models based on target customers",
+    "fun_fact": "B2C companies can scale faster but usually have lower profit margins than B2B"
+  },
+  {
+    "term": "Viral Loop",
+    "slug": "viral-loop",
+    "definition": "A mechanism that encourages users to invite others, creating exponential growth",
+    "example": "Dropbox offered free storage to users who referred friends, driving 3,900% growth in one year",
+    "category": "Growth",
+    "difficulty": 3,
+    "when_to_use": "When discussing rapid, organic user growth strategies",
+    "fun_fact": "Products with strong viral loops (like Snapchat) can achieve massive scale with minimal advertising spend"
+  },
+  {
+    "term": "Growth Hacking",
+    "slug": "growth-hacking",
+    "definition": "Using creative, low-cost strategies to acquire and retain customers rapidly",
+    "example": "Hotmail added 'Get your free email at Hotmail' to every outgoing email, adding 1 million users in 6 months",
+    "category": "Growth",
+    "difficulty": 2,
+    "when_to_use": "When discussing innovative marketing and user acquisition tactics",
+    "fun_fact": "Growth hacking emphasizes experimentation and metrics over traditional marketing"
+  },
+  {
+    "term": "Angel Investor",
+    "slug": "angel-investor",
+    "definition": "A wealthy individual who invests personal funds in early-stage startups in exchange for equity",
+    "example": "Reid Hoffman was an early angel investor in Airbnb when they were just getting started",
+    "category": "Funding",
+    "difficulty": 1,
+    "when_to_use": "When discussing seed-stage funding and early investors",
+    "fun_fact": "Angel investors typically invest $1,000-$100,000 per deal and often provide mentorship"
+  },
+  {
+    "term": "VC",
+    "slug": "vc",
+    "definition": "Venture Capital - institutional investment in high-growth startups, typically in exchange for equity",
+    "example": "Sequoia Capital and Andreessen Horowitz are two of the most famous VC firms in Silicon Valley",
+    "category": "Funding",
+    "difficulty": 1,
+    "when_to_use": "When discussing institutional startup funding and professional investors",
+    "fun_fact": "VCs expect 90% of their investments to fail or barely return capital, betting on a few massive winners"
+  },
+  {
+    "term": "Due Diligence",
+    "slug": "due-diligence",
+    "definition": "The thorough investigation by investors into a company's finances, operations, and potential risks",
+    "example": "Before Series A funding, VCs will conduct extensive due diligence, examining code, financials, and customer contracts",
+    "category": "Funding",
+    "difficulty": 2,
+    "when_to_use": "When discussing the investment vetting process",
+    "fun_fact": "Companies with clean cap tables and good documentation pass due diligence faster"
+  },
+  {
+    "term": "Equity",
+    "slug": "equity",
+    "definition": "Ownership stake in a company, often given to founders, employees, or investors",
+    "example": "Employees receive equity in the form of stock options as part of their compensation package",
+    "category": "Funding",
+    "difficulty": 1,
+    "when_to_use": "When discussing ownership and compensation structures",
+    "fun_fact": "Stock options are a key part of startup compensation, allowing employees to potentially gain significant wealth"
+  },
+  {
+    "term": "Valuation",
+    "slug": "valuation",
+    "definition": "The estimated monetary worth of a company, often determined during funding rounds",
+    "example": "Airbnb was valued at $100 billion during its 2020 IPO, making it one of the most valuable hospitality companies",
+    "category": "Valuation",
+    "difficulty": 2,
+    "when_to_use": "When discussing company worth and funding rounds",
+    "fun_fact": "Early-stage valuations are often based on factors like team, market size, and traction rather than profits"
+  },
+  {
+    "term": "SaaS",
+    "slug": "saas",
+    "definition": "Software-as-a-Service - cloud-based software delivered on a subscription basis",
+    "example": "Salesforce pioneered the SaaS model by delivering CRM software via the internet for a monthly fee",
+    "category": "Business Model",
+    "difficulty": 1,
+    "when_to_use": "When discussing software business models and recurring revenue",
+    "fun_fact": "SaaS companies are highly valued because they generate predictable, recurring revenue"
+  },
+  {
+    "term": "ARR",
+    "slug": "arr",
+    "definition": "Annual Recurring Revenue - predictable revenue expected from subscriptions over one year",
+    "example": "A SaaS company with 1,000 customers paying $1,000/year has $1 million ARR",
+    "category": "Metrics",
+    "difficulty": 2,
+    "when_to_use": "When evaluating SaaS company performance and valuation",
+    "fun_fact": "SaaS companies are often valued at 5-10x their ARR, much higher than software companies with one-time sales"
+  },
+  {
+    "term": "Iteration",
+    "slug": "iteration",
+    "definition": "The process of repeatedly refining a product based on user feedback and data",
+    "example": "Figma iterated through hundreds of design changes based on user feedback before becoming the leading design tool",
+    "category": "Product",
+    "difficulty": 1,
+    "when_to_use": "When discussing the continuous improvement of products",
+    "fun_fact": "Successful startups iterate quickly; speed of iteration often matters more than the initial product idea"
+  },
+  {
+    "term": "Moat",
+    "slug": "moat",
+    "definition": "Competitive advantages that protect a company from competition (from 'moat' around a castle)",
+    "example": "Google's moat includes its search algorithm, massive data, and network effects",
+    "category": "Strategy",
+    "difficulty": 3,
+    "when_to_use": "When discussing what makes a company defensible against competition",
+    "fun_fact": "Network effects (like in Facebook) are the strongest moat; winner-take-most dynamics result"
+  },
+  {
+    "term": "Acquisition",
+    "slug": "acquisition",
+    "definition": "When one company buys another company, usually at a premium price",
+    "example": "Facebook acquired Instagram for $1 billion in 2012, one of the best tech acquisitions ever",
+    "category": "Exit",
+    "difficulty": 1,
+    "when_to_use": "When discussing companies being bought or merged",
+    "fun_fact": "Acquisition is often an exit strategy for startup founders and investors"
+  },
+  {
+    "term": "IPO",
+    "slug": "ipo",
+    "definition": "Initial Public Offering - when a company issues shares to the public and lists on a stock exchange",
+    "example": "Facebook's IPO in 2012 raised $16 billion and made many early employees extremely wealthy",
+    "category": "Exit",
+    "difficulty": 2,
+    "when_to_use": "When discussing a company going public",
+    "fun_fact": "IPO is often called the ultimate exit; it allows employees to finally cash out their equity"
+  },
+  {
+    "term": "Decacorn",
+    "slug": "decacorn",
+    "definition": "A privately-held startup valued at over $10 billion (10x unicorn threshold)",
+    "example": "Stripe became a decacorn in 2021 with a $95 billion valuation, making it the most valuable US startup",
+    "category": "Valuation",
+    "difficulty": 2,
+    "when_to_use": "When referring to extremely valuable private startups",
+    "fun_fact": "Decacorns are incredibly rare; only a handful exist globally despite thousands of unicorns"
+  },
+  {
+    "term": "Seed Round",
+    "slug": "seed-round",
+    "definition": "The first official funding round, typically $50K-$2M from angels and early-stage investors",
+    "example": "Instagram raised $500K in seed funding before Series A, which helped them scale rapidly",
+    "category": "Funding",
+    "difficulty": 2,
+    "when_to_use": "When discussing the earliest stage of startup funding",
+    "fun_fact": "Seed stage companies often have just a prototype or MVP and a strong founding team"
+  },
+  {
+    "term": "Pre-seed",
+    "slug": "pre-seed",
+    "definition": "Funding before seed round, usually bootstrapped or from close friends and family",
+    "example": "Brian Chesky and Joe Gebbia used their own savings and sold cereal boxes to fund Airbnb pre-seed",
+    "category": "Funding",
+    "difficulty": 2,
+    "when_to_use": "When discussing the very early funding stage before institutional investors",
+    "fun_fact": "Pre-seed founders often work on their startup as a side project while maintaining other income"
+  },
+  {
+    "term": "Series B",
+    "slug": "series-b",
+    "definition": "Second major funding round, typically $10-50M for scaling companies with proven product-market fit",
+    "example": "Uber raised $37 million in Series B to expand beyond San Francisco to other cities",
+    "category": "Funding",
+    "difficulty": 2,
+    "when_to_use": "When discussing scaling-stage funding for companies with demonstrated traction",
+    "fun_fact": "Series B companies typically have paying customers and clear path to profitability"
+  },
+  {
+    "term": "Series C",
+    "slug": "series-c",
+    "definition": "Third funding round, typically $50-100M+ for late-stage companies preparing for exit",
+    "example": "Slack raised $340 million in Series C before going public",
+    "category": "Funding",
+    "difficulty": 2,
+    "when_to_use": "When discussing funding for companies scaling towards profitability or IPO",
+    "fun_fact": "Series C investors often include mega-VCs and growth equity firms betting on market dominance"
+  },
+  {
+    "term": "Term Sheet",
+    "slug": "term-sheet",
+    "definition": "A document outlining the terms of investment, including valuation, equity, and investor rights",
+    "example": "The term sheet specified a $50M valuation with a 20% equity stake for the lead investor",
+    "category": "Funding",
+    "difficulty": 3,
+    "when_to_use": "When discussing the formal investment negotiation process",
+    "fun_fact": "Term sheets are non-binding except for confidentiality and exclusivity clauses"
+  },
+  {
+    "term": "Cap Table",
+    "slug": "cap-table",
+    "definition": "Capitalization table showing ownership percentages and equity distribution among founders, investors, and employees",
+    "example": "The cap table showed founders owned 60%, investors held 35%, and employee option pool was 5%",
+    "category": "Funding",
+    "difficulty": 3,
+    "when_to_use": "When discussing company ownership structure and equity allocation",
+    "fun_fact": "A messy cap table can be a deal-breaker for investors and acquirers"
+  },
+  {
+    "term": "Fully Diluted",
+    "slug": "fully-diluted",
+    "definition": "A company valuation that assumes all stock options and convertible securities are exercised",
+    "example": "The company had 10M shares outstanding but 12M fully diluted with option pool",
+    "category": "Funding",
+    "difficulty": 3,
+    "when_to_use": "When calculating true ownership percentages including potential dilution",
+    "fun_fact": "Fully diluted valuations are important for investors to understand real ownership post-funding"
+  },
+  {
+    "term": "Vesting",
+    "slug": "vesting",
+    "definition": "The process of earning equity ownership over time, typically 4 years with a 1-year cliff",
+    "example": "An employee with a 4-year vesting schedule earns 25% of equity per year",
+    "category": "Compensation",
+    "difficulty": 2,
+    "when_to_use": "When discussing employee equity compensation and retention",
+    "fun_fact": "The 1-year cliff prevents employees who leave early from claiming equity"
+  },
+  {
+    "term": "Stock Options",
+    "slug": "stock-options",
+    "definition": "Rights to purchase company shares at a set price, often part of employee compensation",
+    "example": "An engineer received 10,000 stock options at a $0.50 strike price",
+    "category": "Compensation",
+    "difficulty": 2,
+    "when_to_use": "When discussing employee compensation packages in startups",
+    "fun_fact": "Stock options can become very valuable if the company succeeds and goes public"
+  },
+  {
+    "term": "Option Pool",
+    "slug": "option-pool",
+    "definition": "Reserved equity (typically 10-20%) set aside for future employee grants",
+    "example": "The company reserved 2 million shares as an option pool for future employees",
+    "category": "Compensation",
+    "difficulty": 2,
+    "when_to_use": "When discussing hiring plans and employee equity allocation",
+    "fun_fact": "A large option pool signals the company plans aggressive hiring"
+  },
+  {
+    "term": "MRR",
+    "slug": "mrr",
+    "definition": "Monthly Recurring Revenue - predictable revenue from subscriptions each month",
+    "example": "A SaaS company with 1,000 customers paying $100/month has $100K MRR",
+    "category": "Metrics",
+    "difficulty": 2,
+    "when_to_use": "When tracking short-term SaaS company health and growth",
+    "fun_fact": "MRR * 12 = ARR; multiplying MRR by 12 gives annual recurring revenue"
+  },
+  {
+    "term": "NPS",
+    "slug": "nps",
+    "definition": "Net Promoter Score - measures customer satisfaction and likelihood to recommend (0-100)",
+    "example": "A company with NPS of 70 indicates very satisfied customers likely to recommend",
+    "category": "Metrics",
+    "difficulty": 2,
+    "when_to_use": "When measuring customer satisfaction and loyalty",
+    "fun_fact": "Companies with NPS above 50 are considered high performers in customer satisfaction"
+  },
+  {
+    "term": "TAM",
+    "slug": "tam",
+    "definition": "Total Addressable Market - the complete market size if a company captured 100% of customers",
+    "example": "Slack's TAM includes all companies using team communication tools globally - estimated at $50B",
+    "category": "Strategy",
+    "difficulty": 2,
+    "when_to_use": "When evaluating market opportunity and investment potential",
+    "fun_fact": "VCs often ask for TAM estimates to assess if a business can grow to $1B+ revenue"
+  },
+  {
+    "term": "SAM",
+    "slug": "sam",
+    "definition": "Serviceable Addressable Market - the portion of TAM a company can actually reach",
+    "example": "Slack's SAM is the market they can serve with current technology in addressable geographies",
+    "category": "Strategy",
+    "difficulty": 3,
+    "when_to_use": "When refining market opportunity estimates for investor presentations",
+    "fun_fact": "SAM is typically 5-10% of TAM and more realistic for business planning"
+  },
+  {
+    "term": "SOM",
+    "slug": "som",
+    "definition": "Serviceable Obtainable Market - the realistic revenue a company can capture in the near term",
+    "example": "Slack's SOM for year 1 is the companies they can realistically convert to customers",
+    "category": "Strategy",
+    "difficulty": 3,
+    "when_to_use": "When setting aggressive but achievable growth targets",
+    "fun_fact": "SOM drives quarterly and annual sales targets and hiring plans"
+  },
+  {
+    "term": "Go-to-Market",
+    "slug": "go-to-market",
+    "definition": "Strategy for launching a product and acquiring customers in a target market",
+    "example": "Slack's GTM included free trial signups to drive viral adoption in Slack communities",
+    "category": "Strategy",
+    "difficulty": 2,
+    "when_to_use": "When planning product launch strategy and customer acquisition",
+    "fun_fact": "GTM strategy differs dramatically between B2B, B2C, and Enterprise companies"
+  },
+  {
+    "term": "Freemium",
+    "slug": "freemium",
+    "definition": "Business model offering free basic service with paid premium features",
+    "example": "Slack offers free version with limited message history to drive adoption and conversions",
+    "category": "Business Model",
+    "difficulty": 2,
+    "when_to_use": "When describing SaaS products with free and paid tiers",
+    "fun_fact": "Freemium works best when the free product creates enough value to get users hooked"
+  },
+  {
+    "term": "Expansion Revenue",
+    "slug": "expansion-revenue",
+    "definition": "Additional revenue from existing customers through upsells and cross-sells",
+    "example": "Salesforce generates expansion revenue when customers upgrade from Sales Cloud to Service Cloud",
+    "category": "Metrics",
+    "difficulty": 2,
+    "when_to_use": "When analyzing SaaS growth beyond new customer acquisition",
+    "fun_fact": "High expansion revenue indicates strong product adoption and customer satisfaction"
+  },
+  {
+    "term": "Upsell",
+    "slug": "upsell",
+    "definition": "Selling a higher-tier or more expensive version to an existing customer",
+    "example": "Offering a customer a premium plan with more features and higher price",
+    "category": "Sales",
+    "difficulty": 1,
+    "when_to_use": "When discussing revenue growth from existing customers",
+    "fun_fact": "Upselling is more cost-effective than acquiring new customers"
+  },
+  {
+    "term": "Cross-sell",
+    "slug": "cross-sell",
+    "definition": "Selling a different or complementary product to an existing customer",
+    "example": "Selling AWS Lambda to a customer who already uses EC2",
+    "category": "Sales",
+    "difficulty": 1,
+    "when_to_use": "When discussing revenue diversification from existing customer base",
+    "fun_fact": "Cross-sell increases customer lifetime value significantly"
+  },
+  {
+    "term": "Retention",
+    "slug": "retention",
+    "definition": "Percentage of customers who continue using a product over time",
+    "example": "If 80% of customers renew their subscription, retention rate is 80%",
+    "category": "Metrics",
+    "difficulty": 1,
+    "when_to_use": "When measuring customer satisfaction and product stickiness",
+    "fun_fact": "A 5% improvement in retention rate can increase lifetime value by 25-95%"
+  },
+  {
+    "term": "Cohort Analysis",
+    "slug": "cohort-analysis",
+    "definition": "Breaking down users into groups by signup date to track behavior and retention trends",
+    "example": "Analyzing January 2024 signups separately from February 2024 signups",
+    "category": "Analytics",
+    "difficulty": 3,
+    "when_to_use": "When understanding how product improvements affect user behavior over time",
+    "fun_fact": "Cohort analysis reveals seasonal trends and product improvement impact"
+  },
+  {
+    "term": "A/B Testing",
+    "slug": "ab-testing",
+    "definition": "Comparing two versions of a product feature to determine which performs better",
+    "example": "Testing a red button vs blue button to see which gets higher click-through rates",
+    "category": "Product",
+    "difficulty": 2,
+    "when_to_use": "When optimizing product features based on user behavior data",
+    "fun_fact": "Data-driven companies run hundreds of A/B tests monthly to optimize conversion"
+  },
+  {
+    "term": "Conversion Rate",
+    "slug": "conversion-rate",
+    "definition": "Percentage of users who complete a desired action (signup, purchase, etc.)",
+    "example": "If 1,000 visitors land on a page and 50 sign up, conversion rate is 5%",
+    "category": "Metrics",
+    "difficulty": 1,
+    "when_to_use": "When measuring product adoption and sales funnel efficiency",
+    "fun_fact": "Improving conversion rate by 1% can significantly impact revenue"
+  },
+  {
+    "term": "Engagement",
+    "slug": "engagement",
+    "definition": "Level of user interaction and involvement with a product",
+    "example": "Daily active users (DAU) is a key engagement metric for social apps",
+    "category": "Metrics",
+    "difficulty": 1,
+    "when_to_use": "When assessing product stickiness and user satisfaction",
+    "fun_fact": "High engagement typically correlates with high retention and lifetime value"
+  },
+  {
+    "term": "Onboarding",
+    "slug": "onboarding",
+    "definition": "The process of helping new users get started and see value from a product",
+    "example": "Slack's onboarding includes interactive tutorials and pre-filled team setup",
+    "category": "Product",
+    "difficulty": 1,
+    "when_to_use": "When discussing user activation and first-experience design",
+    "fun_fact": "Poor onboarding is one of the top reasons users abandon products"
+  },
+  {
+    "term": "User Experience",
+    "slug": "user-experience",
+    "definition": "Overall experience a user has interacting with a product or service",
+    "example": "Stripe's UX is praised for making complex payments simple and intuitive",
+    "category": "Product",
+    "difficulty": 2,
+    "when_to_use": "When discussing product design and user satisfaction",
+    "fun_fact": "Poor UX can kill a product even if the core idea is sound"
+  },
+  {
+    "term": "Prototype",
+    "slug": "prototype",
+    "definition": "Early version of a product built to test concepts and gather feedback",
+    "example": "A founder might build a low-fidelity prototype in Figma before coding",
+    "category": "Product",
+    "difficulty": 1,
+    "when_to_use": "When discussing early product development and validation",
+    "fun_fact": "Fast prototyping allows quick iteration and learning"
+  },
+  {
+    "term": "Beta",
+    "slug": "beta",
+    "definition": "Early version of software released to limited users for testing before official launch",
+    "example": "Gmail was in beta for 5 years before official release",
+    "category": "Product",
+    "difficulty": 1,
+    "when_to_use": "When discussing pre-launch product testing with real users",
+    "fun_fact": "Beta releases often generate buzz and early adopter feedback"
+  },
+  {
+    "term": "Alpha",
+    "slug": "alpha",
+    "definition": "Very early version of software with core features but many bugs, for internal testing",
+    "example": "Alpha versions are typically used by the development team only",
+    "category": "Product",
+    "difficulty": 1,
+    "when_to_use": "When discussing extremely early stages of product development",
+    "fun_fact": "Alpha comes before beta in the software development lifecycle"
+  },
+  {
+    "term": "Technical Debt",
+    "slug": "technical-debt",
+    "definition": "Code shortcuts and suboptimal solutions that create future maintenance burden",
+    "example": "A startup might accumulate technical debt by cutting corners to ship faster",
+    "category": "Engineering",
+    "difficulty": 2,
+    "when_to_use": "When discussing trade-offs between speed and code quality",
+    "fun_fact": "Unmanaged technical debt can eventually slow down development significantly"
+  },
+  {
+    "term": "Scalability",
+    "slug": "scalability",
+    "definition": "Ability of a system to handle increased load without degrading performance",
+    "example": "Netflix's infrastructure scales to millions of simultaneous users",
+    "category": "Engineering",
+    "difficulty": 2,
+    "when_to_use": "When discussing infrastructure design for growth",
+    "fun_fact": "Early startups often prioritize speed over scalability, then refactor later"
+  },
+  {
+    "term": "API",
+    "slug": "api",
+    "definition": "Application Programming Interface - way for different software to communicate",
+    "example": "Stripe's API allows merchants to accept payments in any app",
+    "category": "Engineering",
+    "difficulty": 2,
+    "when_to_use": "When discussing integrations and third-party developer access",
+    "fun_fact": "Great APIs can become a competitive advantage and revenue driver"
+  },
+  {
+    "term": "SDK",
+    "slug": "sdk",
+    "definition": "Software Development Kit - tools and libraries for building on top of a platform",
+    "example": "Stripe's SDK includes libraries for JavaScript, Python, Ruby, and more",
+    "category": "Engineering",
+    "difficulty": 2,
+    "when_to_use": "When discussing developer tools and integration options",
+    "fun_fact": "Well-designed SDKs can accelerate developer adoption significantly"
+  },
+  {
+    "term": "Open Source",
+    "slug": "open-source",
+    "definition": "Software with source code freely available for anyone to use and modify",
+    "example": "Linux is open source and powers most cloud infrastructure",
+    "category": "Engineering",
+    "difficulty": 2,
+    "when_to_use": "When discussing community-driven software and developer goodwill",
+    "fun_fact": "Many startups build open source projects to drive adoption"
+  },
+  {
+    "term": "Cloud Computing",
+    "slug": "cloud-computing",
+    "definition": "On-demand computing resources (servers, storage, databases) accessible over the internet",
+    "example": "AWS, Google Cloud, and Azure are major cloud computing providers",
+    "category": "Infrastructure",
+    "difficulty": 2,
+    "when_to_use": "When discussing infrastructure costs and scalability",
+    "fun_fact": "Cloud computing eliminated the need for startups to buy expensive servers"
+  },
+  {
+    "term": "DevOps",
+    "slug": "devops",
+    "definition": "Practice of combining software development and IT operations for faster, reliable releases",
+    "example": "Implementing CI/CD pipelines to automatically test and deploy code",
+    "category": "Engineering",
+    "difficulty": 3,
+    "when_to_use": "When discussing deployment processes and team structure",
+    "fun_fact": "DevOps culture can reduce deployment time from months to minutes"
+  },
+  {
+    "term": "CI/CD",
+    "slug": "ci-cd",
+    "definition": "Continuous Integration and Deployment - automating code testing and deployment",
+    "example": "GitHub Actions automatically runs tests on every code commit",
+    "category": "Engineering",
+    "difficulty": 3,
+    "when_to_use": "When discussing development workflow and release velocity",
+    "fun_fact": "Companies with strong CI/CD can deploy dozens of times per day"
+  },
+  {
+    "term": "Agile",
+    "slug": "agile",
+    "definition": "Software development methodology emphasizing flexibility, collaboration, and iteration",
+    "example": "Scrum is the most popular implementation of Agile methodology",
+    "category": "Process",
+    "difficulty": 2,
+    "when_to_use": "When discussing development process and team organization",
+    "fun_fact": "Agile allows teams to pivot quickly based on customer feedback"
+  },
+  {
+    "term": "Sprint",
+    "slug": "sprint",
+    "definition": "Fixed time period (usually 2 weeks) during which a team commits to completing specific work",
+    "example": "During a 2-week sprint, the team commits to building 5 new features",
+    "category": "Process",
+    "difficulty": 1,
+    "when_to_use": "When discussing agile development timelines",
+    "fun_fact": "Sprint planning helps teams focus and measure productivity"
+  },
+  {
+    "term": "OKR",
+    "slug": "okr",
+    "definition": "Objectives and Key Results - goal-setting framework aligning company and individual goals",
+    "example": "Objective: Improve customer retention; Key Result: Increase retention rate from 85% to 92%",
+    "category": "Strategy",
+    "difficulty": 2,
+    "when_to_use": "When discussing company goals and team alignment",
+    "fun_fact": "OKRs are used by Google, Facebook, Netflix, and many other top companies"
+  },
+  {
+    "term": "KPI",
+    "slug": "kpi",
+    "definition": "Key Performance Indicator - metrics that measure success of business goals",
+    "example": "Customer Acquisition Cost (CAC) is a key KPI for growth teams",
+    "category": "Metrics",
+    "difficulty": 1,
+    "when_to_use": "When tracking performance against business objectives",
+    "fun_fact": "Different departments track different KPIs (sales, marketing, engineering)"
+  },
+  {
+    "term": "North Star Metric",
+    "slug": "north-star-metric",
+    "definition": "Single metric that represents core value and success of a company",
+    "example": "Slack's north star is daily active users engaging with messages",
+    "category": "Metrics",
+    "difficulty": 2,
+    "when_to_use": "When defining company success and alignment",
+    "fun_fact": "The north star metric guides all company decisions and resource allocation"
+  },
+  {
+    "term": "Lean Startup",
+    "slug": "lean-startup",
+    "definition": "Methodology emphasizing rapid experimentation, MVP, and learning over detailed planning",
+    "example": "Building MVPs quickly to validate ideas before full development",
+    "category": "Methodology",
+    "difficulty": 2,
+    "when_to_use": "When discussing startup development approach and resource efficiency",
+    "fun_fact": "Lean startup principles were popularized by Eric Ries"
+  },
+  {
+    "term": "Landing Page",
+    "slug": "landing-page",
+    "definition": "Single web page designed to convert visitors into customers or leads",
+    "example": "Dropbox's landing page focuses on explaining value and getting signups",
+    "category": "Marketing",
+    "difficulty": 1,
+    "when_to_use": "When discussing conversion optimization and customer acquisition",
+    "fun_fact": "Landing page conversion rates typically range from 2-5% for good pages"
+  },
+  {
+    "term": "SEO",
+    "slug": "seo",
+    "definition": "Search Engine Optimization - techniques to improve organic search visibility",
+    "example": "Creating high-quality content and building backlinks to rank on Google",
+    "category": "Marketing",
+    "difficulty": 2,
+    "when_to_use": "When discussing organic traffic acquisition",
+    "fun_fact": "The top Google search result gets ~32% of clicks"
+  },
+  {
+    "term": "SEM",
+    "slug": "sem",
+    "definition": "Search Engine Marketing - paid advertising on search engines like Google",
+    "example": "Bidding on keywords like 'project management software' to appear in search ads",
+    "category": "Marketing",
+    "difficulty": 2,
+    "when_to_use": "When discussing paid search advertising",
+    "fun_fact": "SEM can provide immediate traffic but requires ongoing ad spend"
+  },
+  {
+    "term": "CPM",
+    "slug": "cpm",
+    "definition": "Cost Per Mille - cost to reach 1,000 people with an advertisement",
+    "example": "A Facebook ad with $5 CPM costs $5 to show to 1,000 people",
+    "category": "Marketing",
+    "difficulty": 2,
+    "when_to_use": "When comparing display advertising costs",
+    "fun_fact": "CPM varies significantly by audience, geography, and platform"
+  },
+  {
+    "term": "CPC",
+    "slug": "cpc",
+    "definition": "Cost Per Click - amount paid each time someone clicks an advertisement",
+    "example": "Google Ads with $2 CPC costs $2 per click on your ad",
+    "category": "Marketing",
+    "difficulty": 2,
+    "when_to_use": "When discussing paid search advertising costs",
+    "fun_fact": "CPC in competitive industries like finance can exceed $50 per click"
+  },
+  {
+    "term": "CTR",
+    "slug": "ctr",
+    "definition": "Click-Through Rate - percentage of people who click an ad out of those who see it",
+    "example": "An ad shown to 10,000 people that gets 100 clicks has a 1% CTR",
+    "category": "Marketing",
+    "difficulty": 1,
+    "when_to_use": "When measuring advertising effectiveness",
+    "fun_fact": "Average CTR for search ads is around 2%, display ads around 0.5%"
+  },
+  {
+    "term": "ROI",
+    "slug": "roi",
+    "definition": "Return on Investment - profit generated relative to investment made",
+    "example": "Spending $1,000 on ads generating $5,000 in revenue = 400% ROI",
+    "category": "Metrics",
+    "difficulty": 2,
+    "when_to_use": "When evaluating marketing campaign profitability",
+    "fun_fact": "Target ROI varies by business - SaaS aims for 3x ROI on customer acquisition"
+  },
+  {
+    "term": "Content Marketing",
+    "slug": "content-marketing",
+    "definition": "Creating valuable content to attract and retain customers",
+    "example": "HubSpot creates blog posts about inbound marketing to attract customers",
+    "category": "Marketing",
+    "difficulty": 2,
+    "when_to_use": "When building long-term brand awareness and customer acquisition",
+    "fun_fact": "Content marketing generates 3x more leads than outbound marketing"
+  },
+  {
+    "term": "Influencer Marketing",
+    "slug": "influencer-marketing",
+    "definition": "Partnering with influential people to promote a product",
+    "example": "TikTok creators promoting beauty products to their millions of followers",
+    "category": "Marketing",
+    "difficulty": 2,
+    "when_to_use": "When targeting specific communities or demographics",
+    "fun_fact": "Micro-influencers (10K-100K followers) often have higher engagement rates"
+  },
+  {
+    "term": "Product Launch",
+    "slug": "product-launch",
+    "definition": "Coordinated release of a product or feature to market",
+    "example": "Slack's launch in August 2013 included Product Hunt debut and media coverage",
+    "category": "Marketing",
+    "difficulty": 2,
+    "when_to_use": "When coordinating product release and marketing activities",
+    "fun_fact": "First-day momentum on Product Hunt can determine long-term success"
+  },
+  {
+    "term": "Press Release",
+    "slug": "press-release",
+    "definition": "Official announcement distributed to media about company news",
+    "example": "Announcing funding round, partnership, or major feature release",
+    "category": "Marketing",
+    "difficulty": 1,
+    "when_to_use": "When announcing company milestones to press and public",
+    "fun_fact": "Traditional press releases are becoming less effective; social media is often better"
+  },
+  {
+    "term": "Public Relations",
+    "slug": "public-relations",
+    "definition": "Managing company's image and relationships with media and public",
+    "example": "Securing media coverage in TechCrunch, Wall Street Journal, etc.",
+    "category": "Marketing",
+    "difficulty": 2,
+    "when_to_use": "When building brand credibility and media relationships",
+    "fun_fact": "PR-generated media coverage often has more credibility than paid ads"
+  },
+  {
+    "term": "Strategic Partnership",
+    "slug": "strategic-partnership",
+    "definition": "Formal agreement between companies to collaborate and create mutual value",
+    "example": "Stripe partnering with AWS to provide payment solutions to AWS customers",
+    "category": "Business",
+    "difficulty": 2,
+    "when_to_use": "When expanding distribution or capabilities through partnerships",
+    "fun_fact": "Strategic partnerships can accelerate growth faster than building alone"
+  },
+  {
+    "term": "Channel Partner",
+    "slug": "channel-partner",
+    "definition": "Company authorized to resell or distribute another company's product",
+    "example": "AWS resellers who bundle cloud services with consulting",
+    "category": "Business",
+    "difficulty": 2,
+    "when_to_use": "When expanding distribution through partners",
+    "fun_fact": "Channel partnerships can generate 30%+ of enterprise software revenue"
+  },
+  {
+    "term": "Reseller",
+    "slug": "reseller",
+    "definition": "Company that purchases product and sells it to end customers",
+    "example": "Best Buy is a reseller for consumer electronics",
+    "category": "Business",
+    "difficulty": 1,
+    "when_to_use": "When discussing distribution channels and sales models",
+    "fun_fact": "Resellers need margin incentives to effectively sell products"
+  },
+  {
+    "term": "Enterprise Sales",
+    "slug": "enterprise-sales",
+    "definition": "Sales process targeting large organizations with long, complex buying cycles",
+    "example": "Selling a $500K+ contract to a Fortune 500 company",
+    "category": "Sales",
+    "difficulty": 3,
+    "when_to_use": "When discussing B2B sales to large customers",
+    "fun_fact": "Enterprise deals can take 6-12 months to close but provide stable revenue"
+  },
+  {
+    "term": "SMB",
+    "slug": "smb",
+    "definition": "Small and Medium Business - companies with 10-1,000 employees",
+    "example": "Local digital marketing agencies, web design firms",
+    "category": "Business",
+    "difficulty": 1,
+    "when_to_use": "When discussing market segments by company size",
+    "fun_fact": "SMB is often easier to sell to but has lower average contract value"
+  },
+  {
+    "term": "Mid-market",
+    "slug": "mid-market",
+    "definition": "Companies with 1,000-10,000 employees or $50M-$1B revenue",
+    "example": "A regional bank or manufacturing company",
+    "category": "Business",
+    "difficulty": 1,
+    "when_to_use": "When discussing market segments and customer targeting",
+    "fun_fact": "Mid-market is often called the 'Goldilocks zone' for growth startups"
+  },
+  {
+    "term": "Enterprise",
+    "slug": "enterprise",
+    "definition": "Large organizations with 10,000+ employees or $1B+ revenue",
+    "example": "Fortune 500 companies like Microsoft, IBM, Johnson & Johnson",
+    "category": "Business",
+    "difficulty": 1,
+    "when_to_use": "When discussing large customer segments",
+    "fun_fact": "Enterprise customers often require custom features and dedicated support"
+  },
+  {
+    "term": "Account Management",
+    "slug": "account-management",
+    "definition": "Managing ongoing relationships with key customers to ensure satisfaction",
+    "example": "Account managers ensure customers get value and renew subscriptions",
+    "category": "Sales",
+    "difficulty": 2,
+    "when_to_use": "When discussing customer retention and upselling",
+    "fun_fact": "Good account management can reduce churn and increase LTV"
+  },
+  {
+    "term": "Customer Success",
+    "slug": "customer-success",
+    "definition": "Proactive approach to helping customers achieve their goals with a product",
+    "example": "Slack's customer success team helps teams maximize their Slack usage",
+    "category": "Operations",
+    "difficulty": 2,
+    "when_to_use": "When discussing customer retention and product adoption",
+    "fun_fact": "Customer success is now as important as sales for SaaS companies"
+  },
+  {
+    "term": "CRM",
+    "slug": "crm",
+    "definition": "Customer Relationship Management - software for managing customer interactions",
+    "example": "Salesforce is the market leader for enterprise CRM",
+    "category": "Business",
+    "difficulty": 2,
+    "when_to_use": "When discussing sales processes and customer data management",
+    "fun_fact": "CRM systems help teams track deals and improve sales efficiency"
+  },
+  {
+    "term": "Pitch Deck",
+    "slug": "pitch-deck",
+    "definition": "Presentation (typically 10-15 slides) used to pitch startup to investors",
+    "example": "Airbnb's pitch deck is famous for explaining concept clearly with visuals",
+    "category": "Fundraising",
+    "difficulty": 2,
+    "when_to_use": "When preparing to present to investors",
+    "fun_fact": "A great pitch deck can be the difference between getting funded and not"
+  },
+  {
+    "term": "Demo",
+    "slug": "demo",
+    "definition": "Live demonstration of a product's features and capabilities",
+    "example": "Showing a prospective customer how the software solves their problem",
+    "category": "Sales",
+    "difficulty": 1,
+    "when_to_use": "When selling to customers or showcasing to investors",
+    "fun_fact": "Great demos focus on customer benefits, not technical features"
+  },
+  {
+    "term": "Pitch",
+    "slug": "pitch",
+    "definition": "Persuasive presentation of a business idea to investors or customers",
+    "example": "30-second elevator pitch for a startup idea",
+    "category": "Fundraising",
+    "difficulty": 2,
+    "when_to_use": "When seeking investment or selling to customers",
+    "fun_fact": "The best pitches tell a compelling story, not just present data"
+  },
+  {
+    "term": "Advisor",
+    "slug": "advisor",
+    "definition": "Experienced professional who provides guidance to startups without formal role",
+    "example": "Former CEO advising early-stage startup on fundraising",
+    "category": "Team",
+    "difficulty": 1,
+    "when_to_use": "When seeking guidance from experienced professionals",
+    "fun_fact": "Good advisors can be as valuable as employees but with more flexibility"
+  },
+  {
+    "term": "Mentor",
+    "slug": "mentor",
+    "definition": "Experienced person who guides and helps develop someone less experienced",
+    "example": "Startup founder mentoring new entrepreneurs",
+    "category": "Team",
+    "difficulty": 1,
+    "when_to_use": "When seeking guidance on career or startup challenges",
+    "fun_fact": "Many successful founders credit mentors for their success"
+  },
+  {
+    "term": "Accelerator",
+    "slug": "accelerator",
+    "definition": "Program that provides mentoring, resources, and funding to early-stage startups",
+    "example": "Y Combinator is the most famous startup accelerator",
+    "category": "Fundraising",
+    "difficulty": 2,
+    "when_to_use": "When discussing startup support programs and funding",
+    "fun_fact": "Y Combinator has funded companies like Airbnb, Dropbox, and Stripe"
+  },
+  {
+    "term": "Bootstrapping",
+    "slug": "bootstrapping",
+    "definition": "Starting and growing a company using personal savings and operating profits",
+    "example": "Mailchimp was bootstrapped for 10 years before seeking outside investment",
+    "category": "Funding",
+    "difficulty": 2,
+    "when_to_use": "When discussing self-funded startup approach",
+    "fun_fact": "Bootstrapped companies have more autonomy but grow slower"
+  },
+  {
+    "term": "Crowdfunding",
+    "slug": "crowdfunding",
+    "definition": "Raising money from many small investors through online platforms",
+    "example": "Kickstarter campaigns raising millions for new products",
+    "category": "Funding",
+    "difficulty": 2,
+    "when_to_use": "When discussing alternative funding methods and validation",
+    "fun_fact": "Successful crowdfunding campaigns provide both capital and market validation"
+  },
+  {
+    "term": "Minimum Lovable Product",
+    "slug": "minimum-lovable-product",
+    "definition": "Stripped-down product with enough features to delight early customers",
+    "example": "Slack as MLP with just the core messaging functionality",
+    "category": "Product",
+    "difficulty": 2,
+    "when_to_use": "When discussing MVP evolution towards delightful products",
+    "fun_fact": "MLP is an evolution of MVP concept emphasizing customer love"
+  },
+  {
+    "term": "Roadmap",
+    "slug": "roadmap",
+    "definition": "Plan of features and milestones a product will deliver over time",
+    "example": "Product roadmap showing Q1, Q2, Q3 feature releases",
+    "category": "Product",
+    "difficulty": 2,
+    "when_to_use": "When communicating product direction to customers and team",
+    "fun_fact": "Public roadmaps increase customer loyalty and reduce feature requests"
+  },
+  {
+    "term": "Monetization",
+    "slug": "monetization",
+    "definition": "Converting users or traffic into revenue through various business models",
+    "example": "Monetizing free app through premium tiers, ads, or in-app purchases",
+    "category": "Business",
+    "difficulty": 2,
+    "when_to_use": "When discussing revenue generation strategies",
+    "fun_fact": "Getting monetization wrong can kill otherwise successful products"
+  }
+]
